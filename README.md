@@ -1,2 +1,0 @@
-# huzaifa-cv
-myPortfoilio
