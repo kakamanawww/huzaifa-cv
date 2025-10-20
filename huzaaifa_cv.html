@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huzaifa Abdul Islam - Flutter Developer</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.5;
+            color: #2D3748;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: #FFFFFF;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #E2E8F0;
+        }
+        
+        .name-title h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1A202C;
+            margin-bottom: 4px;
+        }
+        
+        .name-title .title {
+            font-size: 16px;
+            color: #4A5568;
+            font-weight: 500;
+        }
+        
+        .contact {
+            font-size: 12px;
+            text-align: right;
+        }
+        
+        .contact div { margin-bottom: 4px; }
+        
+        .summary {
+            background: #F7FAFC;
+            padding: 20px;
+            border-left: 4px solid #3182CE;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+        
+        .section h2 {
+            font-size: 18px;
+            color: #2D3748;
+            font-weight: 600;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #E2E8F0;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+        
+        .skill {
+            background: #EDF2F7;
+            color: #4A5568;
+            padding: 6px 12px;
+            border-radius: 16px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        
+        .project {
+            margin-bottom: 12px;
+            padding-left: 15px;
+            border-left: 3px solid #48BB78;
+        }
+        
+        .project-title {
+            font-weight: 600;
+            color: #2D3748;
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+        
+        .project-meta {
+            font-size: 11px;
+            color: #718096;
+            margin-bottom: 4px;
+        }
+        
+        .project-desc {
+            font-size: 12px;
+            color: #4A5568;
+            margin-bottom: 4px;
+        }
+        
+        .project-links {
+            font-size: 10px;
+        }
+        
+        .project-links a {
+            color: #3182CE;
+            text-decoration: none;
+            margin-right: 8px;
+            background: #F7FAFC;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        
+        .project-links a:hover {
+            background: #E2E8F0;
+        }
+        
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 15px;
+        }
+        
+        .metric {
+            background: #F7FAFC;
+            padding: 12px;
+            border-radius: 6px;
+            text-align: center;
+            border: 1px solid #E2E8F0;
+        }
+        
+        .metric-value {
+            font-size: 20px;
+            font-weight: 700;
+            color: #2D3748;
+            display: block;
+        }
+        
+        .metric-label {
+            font-size: 11px;
+            color: #718096;
+        }
+        
+        .btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #3182CE;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 14px;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(49,130,206,0.3);
+        }
+        
+        .btn:hover {
+            background: #2B6CB0;
+        }
+        
+        @media print {
+            .btn { display: none !important; }
+            body { padding: 15px !important; }
+        }
+        
+        @page { margin: 15mm; size: A4; }
+    </style>
+</head>
+<body>
+    <button class="btn" onclick="generatePDF()">📄 Download PDF</button>
+    
+    <div class="header">
+        <div class="name-title">
+            <h1>Huzaifa Abdul Islam</h1>
+            <div class="title">Frontend Flutter Developer & UI/UX Designer</div>
+        </div>
+        <div class="contact">
+            <div>📧 zaifabtt@gmail.com</div>
+            <div>📱 +92 309 4713588</div>
+            <div>🌐 Portfolio Available</div>
+        </div>
+    </div>
+
+    <div class="summary">
+        <strong>2.5+ years experience</strong> building <strong>7 production Flutter apps</strong> for iOS/Android with <strong>10K+ downloads</strong>. Expert in <strong>complete UI/UX design (600+ screens)</strong>, <strong>REST APIs</strong>, <strong>TEZOS blockchain</strong>, <strong>EIDAS signatures</strong>, and <strong>Scrum methodologies</strong>. Delivered solutions for construction, energy, legal, health, and enterprise sectors.
+    </div>
+
+    <div class="section">
+        <h2>📱 All 7 Production Projects</h2>
+        
+        <div class="project">
+            <div class="project-title">🏗️ CEERTIF - Construction & Insurance</div>
+            <div class="project-meta">iOS/Android | 330+ Daily Users | 797K+ Files Secured</div>
+            <div class="project-desc">Complete UI/UX + APIs. Multilingual (8 languages). Blockchain watermarking for tamper-proof media.</div>
+            <div class="project-links">
+                <a href="https://apps.apple.com/us/app/ceertifs/id1456381091" target="_blank">App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.hexasoft.bch" target="_blank">Play Store</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">⚡ WATT AUDIT - Energy Efficiency</div>
+            <div class="project-meta">iOS/Android | EIDAS Signatures | Paperless CEE Dossiers</div>
+            <div class="project-desc">Real-time quotes, GPS tracking, automated PDF generation, blockchain-secured files.</div>
+            <div class="project-links">
+                <a href="https://apps.apple.com/in/app/watt-audit/id6449857114" target="_blank">App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=io.hexasoft.ceert_audit" target="_blank">Play Store</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">🛡️ NANSHEE - Anti-Harassment B2B</div>
+            <div class="project-meta">iOS/Android | Blockchain Evidence | Workplace Safety</div>
+            <div class="project-desc">Secure evidence collection (photos/videos/audio). TEZOS blockchain for legal admissibility.</div>
+            <div class="project-links">
+                <a href="https://play.google.com/store/apps/details?id=io.codelounge.nanshe" target="_blank">Play Store</a>
+                <a href="https://www.nanshee.com/" target="_blank">Website</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">⚖️ Mohameek - Legal Platform</div>
+            <div class="project-meta">Android | 5K+ Downloads | 600 Screens Designed</div>
+            <div class="project-desc">Bilingual (Arabic/English RTL). Lawyer-client matching, chat, video consultations.</div>
+            <div class="project-links">
+                <a href="https://play.google.com/store/apps/details?id=com.raqmia.mohameek" target="_blank">Play Store</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">🥜 Spotted Allergy - Health Tech</div>
+            <div class="project-meta">iOS/Android | Saudi University Project | Allergy Management</div>
+            <div class="project-desc">Barcode/QR scanning, real-time alerts, reaction logging. 32+ screens with RTL support.</div>
+            <div class="project-links">
+                <a href="#" target="_blank">Academic Project</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">🔒 SNAPFIX - Enterprise AI+Blockchain</div>
+            <div class="project-meta">iOS Exclusive | Field Operations | AI Dashboards</div>
+            <div class="project-desc">Real-time monitoring, immutable transaction logs, advanced encryption for logistics/government.</div>
+            <div class="project-links">
+                <a href="https://apps.apple.com/pk/app/snapfix/id6464482269" target="_blank">App Store</a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">🏢 Inssitu - Construction Compliance</div>
+            <div class="project-meta">iOS (iPhone/iPad) | Responsive Layouts | Risk Management</div>
+            <div class="project-desc">Dual-device UI with Flutter Layout Builder. Inspection reports, government incentives.</div>
+            <div class="project-links">
+                <a href="#" target="_blank">iOS Exclusive</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>📊 Impact Metrics</h2>
+        <div class="metrics">
+            <div class="metric">
+                <span class="metric-value">7</span>
+                <div class="metric-label">Live Apps</div>
+            </div>
+            <div class="metric">
+                <span class="metric-value">10K+</span>
+                <div class="metric-label">Downloads</div>
+            </div>
+            <div class="metric">
+                <span class="metric-value">600+</span>
+                <div class="metric-label">Screens</div>
+            </div>
+            <div class="metric">
+                <span class="metric-value">797K+</span>
+                <div class="metric-label">Files Secured</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🛠️ Technical Skills</h2>
+        <div class="skills">
+            <div class="skill">Flutter (Dart)</div>
+            <div class="skill">Figma / Adobe XD</div>
+            <div class="skill">RESTful APIs</div>
+            <div class="skill">TEZOS Blockchain</div>
+            <div class="skill">EIDAS Signatures</div>
+            <div class="skill">iOS / Android</div>
+            <div class="skill">Responsive Design</div>
+            <div class="skill">RTL Support (8 Languages)</div>
+            <div class="skill">GPS / QR Scanning</div>
+            <div class="skill">Layout Builder</div>
+            <div class="skill">Push Notifications</div>
+            <div class="skill">Scrum Certified</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>📚 Education & Certifications</h2>
+        <div style="font-size: 13px;">
+            <div><strong>Bachelor of Computer Science</strong> - 4 Semesters Completed</div>
+            <div style="margin-top: 8px;"><strong>ICS - Intermediate</strong> - Concordia College</div>
+            <div style="margin-top: 15px; padding: 10px; background: #F7FAFC; border-radius: 6px;">
+                <strong>✅ Scrum Certification</strong> 
+                <a href="https://bcert.me/skqzgdlno" target="_blank" style="color: #3182CE; font-size: 12px;">🔗 View Badge</a>
+                <br><small>Project Management | Agile Methodologies | Team Coordination</small>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function generatePDF() {
+            const element = document.body;
+            html2pdf()
+                .set({
+                    margin: 0.5,
+                    filename: 'Huzaifa_Flutter_CV_7_Projects.pdf',
+                    image: { type: 'jpeg', quality: 0.98 },
+                    html2canvas: { 
+                        scale: 2,
+                        useCORS: true,
+                        letterRendering: true
+                    },
+                    jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' }
+                })
+                .from(element)
+                .save();
+        }
+    </script>
+</body>
+</html>
